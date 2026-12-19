@@ -1,0 +1,63 @@
+{
+  "item": {
+    "id": "979885586881",
+    "restype": "watchface",
+    "name": "FORMA 折扇",
+    "description": "以东方传统折扇为灵感，将指针化作折扇两侧的外骨，让时间的流逝宛如扇面徐徐开合。\n极简新中式几何美学，主推墨绿山水渐变底色，搭配等长错宽的宽体时针（末端红点辨位）与纤细分针，底部数据置于外圈之外，克制留白、清晰易读。\n每次亮屏瞬间，指针自 12 点位向当前时间丝滑展开，等距扇骨随之逐根渐亮舒展；轻点底部日期区可切换四套高定配色，并配备纯黑低功耗模拟指针息屏显示。",
+    "preview": [
+      "media/03_详情图_折扇展开.webp",
+      "media/02_详情图_四色切换.webp",
+      "media/04_详情图_表盘细节.webp",
+      "media/05_详情图_型号适配.webp"
+    ],
+    "icon": "media/00_图标_1x1.webp",
+    "cover": "media/01_主图_封面.webp",
+    "author": [
+      {
+        "name": "HavenMark",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/FORMA-Fan-Watch6.face",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/FORMA-Fan-Band10Pro.face",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/FORMA-Fan-Band9Pro.face",
+      "versionCode": 65536
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/FORMA-Fan-WatchS4-41mm-TEST.face",
+      "versionCode": 65536
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/FORMA-Fan-WatchS4-41mm-TEST.face",
+      "versionCode": 65536
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/FORMA-Fan-WatchS4-41mm-TEST.face",
+      "versionCode": 65536
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/FORMA-Fan-WatchS5.face",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
